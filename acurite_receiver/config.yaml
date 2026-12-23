@@ -1,0 +1,15 @@
+name: AcuRite Lightning Receiver
+version: "0.1.0"
+slug: acurite_receiver
+description: Receive AcuRite 06045M weather and lightning reports with a USB RTL-SDR.
+url: https://github.com/AlkalineDevelopment/ha-acurite-lightning
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+usb: true
+options:
+  device: "0"
+schema:
+  device: str

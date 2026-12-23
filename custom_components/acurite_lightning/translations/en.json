@@ -1,0 +1,38 @@
+{
+  "title": "AcuRite Lightning",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect your receiver",
+        "description": "Keep the default for the AcuRite Lightning Receiver app. For a separate Pi dashboard, enter its local URL instead.",
+        "data": {
+          "url": "Receiver URL"
+        }
+      },
+      "device": {
+        "title": "Choose a lightning detector",
+        "description": "Select the sensor ID and channel. Repeat setup for additional detectors.",
+        "data": {
+          "detector": "Detector"
+        }
+      },
+      "reconfigure": {
+        "title": "Change receiver",
+        "description": "The same sensor ID and channel must be reporting on the new receiver.",
+        "data": {
+          "url": "Receiver URL"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Enter a receiver hostname or HTTP(S) URL without credentials.",
+      "cannot_connect": "Cannot read the receiver. Check its address and that the app or Pi dashboard is running.",
+      "no_sensor": "No live 06045M packets yet. Allow up to 90 seconds, then check the radio, antenna and batteries.",
+      "wrong_sensor": "The paired detector is missing. Check its channel and ID."
+    },
+    "abort": {
+      "already_configured": "This detector is already paired. Use Reconfigure to change its receiver.",
+      "reconfigure_successful": "Receiver updated."
+    }
+  }
+}
